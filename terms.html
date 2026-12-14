@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Key Terms | HUSH Study Guide</title>
+<script>
+window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+</script>
+<script defer src="/_vercel/insights/script.js"></script>
+<style>
+:root{--ink:#17202a;--muted:#667085;--paper:#f7f7f2;--card:#fff;--line:#d9dee7;--navy:#14213d;--teal:#0f766e}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}a{color:inherit}.wrap{max-width:1220px;margin:auto;padding:0 22px}
+nav{position:sticky;top:0;z-index:5;background:rgba(247,247,242,.94);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}.nav-inner{display:flex;gap:8px;align-items:center;min-height:58px;overflow:auto}.nav-inner a{font-weight:750;text-decoration:none;padding:9px 13px;border-radius:999px;white-space:nowrap}.nav-inner a:hover{background:#e9eeef}.site-brand{margin-left:auto;font-weight:900;letter-spacing:.08em;color:var(--navy);white-space:nowrap;padding-left:18px}.section{padding:48px 0}.section-head{display:flex;justify-content:space-between;gap:16px;align-items:end;margin-bottom:22px}.section h1{font-size:clamp(1.9rem,4vw,3rem);margin:0;color:var(--navy)}.section-intro{color:var(--muted);max-width:740px;margin:6px 0 0}.controls{display:flex;flex-wrap:wrap;gap:10px;margin:20px 0}.controls input{font:inherit;border:1px solid var(--line);background:#fff;border-radius:10px;padding:11px 13px;min-height:44px;flex:1 1 320px}.count{font-size:.9rem;color:var(--muted);font-weight:700;align-self:center}.terms-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:16px}.term-card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:19px;box-shadow:0 4px 12px rgba(20,33,61,.035)}.term-card h2{margin:0 0 6px;color:var(--navy);font-size:1.08rem}.term-card p{margin:0;color:#344054}.backtop{text-decoration:none;color:var(--teal);font-weight:800;font-size:.9rem}.floating-top{position:fixed;right:22px;bottom:22px;z-index:10;width:46px;height:46px;display:grid;place-items:center;border-radius:50%;background:var(--teal);color:#fff;text-decoration:none;font-size:1.35rem;font-weight:900;box-shadow:0 8px 18px rgba(15,118,110,.28)}.floating-top:hover{background:#0b5e58}footer{background:var(--navy);color:#dfe7f0;padding:28px 0;margin-top:22px;font-size:.9rem}footer p{margin:0}.empty{padding:28px;border:1px dashed var(--line);border-radius:14px;color:var(--muted);background:#fff}
+@media(max-width:760px){.section{padding:34px 0}}
+</style>
+</head>
+<body id="top">
+<nav><div class="wrap nav-inner"><a href="human-geography-timeline.html">Timeline</a><a href="terms.html">Key terms</a><a href="presidents.html">Presidents</a><span class="site-brand">HUSH Study Guide</span></div></nav>
+<main class="wrap"><section class="section"><div class="section-head"><div><h1>Key terms</h1><p class="section-intro">Foundational concepts from the guide that stand on their own rather than marking one dated event.</p></div><a class="backtop" href="#top">Back to top ↑</a></div><div class="controls"><input id="search" type="search" placeholder="Search key terms…" aria-label="Search key terms"><span class="count" id="count"></span></div><div class="terms-grid" id="termsList"></div></section></main>
+<footer><div class="wrap"><p>Built as an offline, searchable study site. No external libraries or network connection are required.</p></div></footer>
+<a class="floating-top" href="#top" aria-label="Back to top" title="Back to top">↑</a>
+<script>
+const TERMS = [
+{title:'Human Geography',text:'The study of how human activity affects and is influenced by Earth’s surface.'},
+{title:'Location',text:'Describes where something is. Absolute location uses coordinates or an address. Relative location describes position in relation to something else.'},
+{title:'Place',text:'Describes an area’s characteristics, including physical characteristics such as climate and terrain and human characteristics such as buildings and transportation networks.'},
+{title:'Regions',text:'Subdivisions of the world. Formal regions share defined traits, functional regions are organized around a service or activity, and perceptual regions reflect people’s impressions.'},
+{title:'Movement',text:'The spread of people, goods, and ideas. Migration moves people, transportation moves goods, and communication spreads ideas.'},
+{title:'Human–Environment Interactions',text:'Relationships between people and the environment through adaptations, impacts, and resource use.'},
+{title:'Migration Concepts',text:'Immigration is entering a country to live there. Emigration is leaving. Push factors drive people away, pull factors attract them, and migration can be voluntary or involuntary.'},
+{title:'Checks and Balances',text:'Each branch of government limits the others so no branch has too much power.'},
+{title:'Federalism',text:'Power is divided between the national government and state governments.'},
+{title:'Judicial Review',text:'The judiciary can declare a law unconstitutional.'},
+{title:'Limited Government',text:'Government may act only within the authority given to it by the people and the Constitution.'},
+{title:'Popular Sovereignty',text:'Government authority is created and sustained by the consent of the people.'},
+{title:'Separation of Powers',text:'Basic government powers are distributed among three branches.'},
+{title:'Pure, Speech Plus, and Symbolic Speech',text:'Pure speech communicates ideas through words. Speech plus combines expression with action. Symbolic speech communicates a message through actions or symbols.'},
+{title:'Diplomacy',text:'Negotiating with other nations peacefully.'},
+{title:'Collective Security',text:'Countries work together against any nation that threatens their peace or security.'},
+{title:'Isolationism',text:'Avoiding participation in wars between other nations.'},
+{title:'Imperialism',text:'Creating an empire by dominating other nations for economic, political, ideological, or religious purposes.'},
+{title:'Idealism and Realism',text:'Idealism emphasizes promoting rights, liberty, democracy, and equality abroad. Realism emphasizes gaining power and influence.'},
+{title:'Sectionalism',text:'Exaggerated loyalty to a particular geographic region or idea that creates divisions.'},
+{title:'Just War Theory',text:'Jus ad bellum covers the rules for entering war. Jus in bello covers conduct during war, including limits on weapons and harm to civilians.'},
+{title:'Nuclear Fallout',text:'Dangerous radioactive material produced and spread over a wide area after an atomic bomb is deployed.'},
+{title:'Racial Profiling',text:'Singling people out for suspicion based on perceived race, ethnicity, or religion.'},
+{title:'Islamophobia',text:'Fear, hatred, or prejudice toward Islam or Muslims.'}
+];
+const root=document.querySelector('#termsList'),search=document.querySelector('#search'),count=document.querySelector('#count');
+function render(){const q=search.value.trim().toLowerCase();const items=TERMS.filter(t=>!q||[t.title,t.text].join(' ').toLowerCase().includes(q));count.textContent=`Showing ${items.length} of ${TERMS.length}`;root.innerHTML='';if(!items.length){root.innerHTML='<div class="empty">No matching key terms.</div>';return}items.forEach(t=>{const el=document.createElement('article');el.className='term-card';el.innerHTML=`<h2>${t.title}</h2><p>${t.text}</p>`;root.appendChild(el)})}
+search.addEventListener('input',render);render();
+</script>
+</body>
+</html>
+
