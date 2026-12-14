@@ -45,7 +45,19 @@ const TERMS = [
 {title:'Just War Theory',text:'Jus ad bellum covers the rules for entering war. Jus in bello covers conduct during war, including limits on weapons and harm to civilians.'},
 {title:'Nuclear Fallout',text:'Dangerous radioactive material produced and spread over a wide area after an atomic bomb is deployed.'},
 {title:'Racial Profiling',text:'Singling people out for suspicion based on perceived race, ethnicity, or religion.'},
-{title:'Islamophobia',text:'Fear, hatred, or prejudice toward Islam or Muslims.'}
+{title:'Islamophobia',text:'Fear, hatred, or prejudice toward Islam or Muslims.'},
+{title:'African Customary Law',text:'Community elders resolve crime and disputes. Land and animals belong to the community, with clans led by chiefs.'},
+{title:'Aztec Law',text:'Royal decrees and inherited customs supported a three-level judicial system and different prison types.'},
+{title:'English Common Law',text:'Precedent, judicial reasoning, and individual rights formed a foundation for the U.S. legal system.'},
+{title:'Hawaiian Kapu',text:'A system of prohibitions focused on justice, unity, protection of vulnerable people, and fair punishment.'},
+{title:'Foundations of Democratic Systems',text:'Checks and balances, federalism, judicial review, limited government, popular sovereignty, and separation of powers.'},
+{title:'Types of Speech',text:'Pure speech, speech plus, and symbolic speech describe protected expression through words, actions, and symbols.'},
+{title:'Idealist',text:'A protector-of-ideals approach that promotes rights, liberty, democracy, and equality abroad.'},
+{title:'Realist',text:'An approach that seeks more power and influence in international affairs.'},
+{title:'Agent Orange',text:'A herbicide sprayed to destroy jungle cover and crops, causing lasting health, environmental, and economic damage.'},
+{title:'Napalm',text:'A highly flammable gel that adhered to skin and burned for a prolonged time.'},
+{title:'Silicon Valley',text:'An immigrant-founded technology center whose startups created jobs and helped develop U.S. technology.'},
+{title:'Salinas Valley',text:'An agricultural region where undocumented immigrant labor has been central to planting, tending, and harvesting crops.'}
 ];
 const root=document.querySelector('#termsList'),search=document.querySelector('#search'),count=document.querySelector('#count');
 function render(){const q=search.value.trim().toLowerCase();const items=TERMS.filter(t=>!q||[t.title,t.text].join(' ').toLowerCase().includes(q));count.textContent=`Showing ${items.length} of ${TERMS.length}`;root.innerHTML='';if(!items.length){root.innerHTML='<div class="empty">No matching key terms.</div>';return}items.forEach(t=>{const el=document.createElement('article');el.className='term-card';el.innerHTML=`<h2>${t.title}</h2><p>${t.text}</p>`;root.appendChild(el)})}
