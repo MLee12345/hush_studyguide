@@ -23,7 +23,7 @@ nav{position:sticky;top:0;z-index:5;background:rgba(247,247,242,.94);backdrop-fi
 <a class="floating-top" href="#top" aria-label="Back to top" title="Back to top">↑</a>
 <script>
 const PRESIDENTS = [
-{name:'George Washington',term:'1789–1797',role:'First U.S. president',text:'The notes connect Washington to the “Town Destroyer” nickname after he ordered the destruction of 30 Iroquois towns.'},
+{name:'George Washington',term:'1789–1797',role:'First U.S. president',text:'Washington earned the “Town Destroyer” nickname after ordering the destruction of 30 Iroquois towns.'},
 {name:'James Monroe',term:'1817–1825',role:'Foreign policy',text:'Issued the Monroe Doctrine in 1823, warning European powers against further intervention in the Western Hemisphere.'},
 {name:'Andrew Jackson',term:'1829–1837',role:'Indigenous removal',text:'Backed the Indian Removal Act, which took Native land in the South and forced tribes west of the Mississippi.'},
 {name:'James K. Polk',term:'1845–1849',role:'Expansion',text:'Sent armed soldiers into disputed territory before the Mexican-American War, according to the notes.'},
@@ -33,20 +33,20 @@ const PRESIDENTS = [
 {name:'Franklin D. Roosevelt',term:'1933–1945',role:'World War II',text:'Appealed to an isolationist public, imposed sanctions on Japan, announced the Four Freedoms, and proposed Lend-Lease.'},
 {name:'Harry S. Truman',term:'1945–1953',role:'Cold War',text:'His administration is represented by the Truman Doctrine, which pledged support for democracies facing authoritarian or communist threats.'},
 {name:'Dwight D. Eisenhower',term:'1953–1961',role:'Cold War',text:'Created the Domino Theory, arguing that one country falling to communism could pull neighboring countries along.'},
-{name:'John F. Kennedy',term:'1961–1963',role:'Vietnam',text:'The notes say Kennedy and the CIA arranged the coup in which South Vietnamese leader Ngo Dinh Diem died.'},
+{name:'John F. Kennedy',term:'1961–1963',role:'Vietnam',text:'Kennedy and the CIA arranged the coup in which South Vietnamese leader Ngo Dinh Diem died.'},
 {name:'Lyndon B. Johnson',term:'1963–1969',role:'Vietnam',text:'Expanded U.S. troops and resources in Vietnam and received broad authority through the Gulf of Tonkin Resolution.'},
-{name:'Richard Nixon',term:'1969–1974',role:'Vietnam & détente',text:'Used Vietnamization, eased tensions with the Soviet Union and China through détente, and described a post-1991 humanitarian “New World Order” in the notes.'},
+{name:'Richard Nixon',term:'1969–1974',role:'Vietnam & détente',text:'Used Vietnamization, eased tensions with the Soviet Union and China through détente, and described a post-1991 humanitarian “New World Order.”'},
 {name:'Ronald Reagan',term:'1981–1989',role:'Late Cold War',text:'Held summits with Mikhail Gorbachev and encouraged democratic revolt in Soviet-influenced countries while increasing military spending.'},
 {name:'George H. W. Bush',term:'1989–1993',role:'Post-Cold War',text:'Deployed U.S. troops to Somalia for Operation Restore Hope to deliver food and provide stability during famine and civil war.'},
 {name:'Bill Clinton',term:'1993–2001',role:'Humanitarian intervention',text:'Withdrew U.S. troops from Somalia after the Battle of Mogadishu and public outcry over the mission’s violence.'},
-{name:'George W. Bush',term:'2001–2009',role:'Post-9/11 security',text:'The Bush administration asked Congress for expanded powers after 9/11. The notes connect this period to the Patriot Act, Guantanamo Bay, the Iraq War, and drone strikes.'},
+{name:'George W. Bush',term:'2001–2009',role:'Post-9/11 security',text:'The Bush administration asked Congress for expanded powers after 9/11. This period included the Patriot Act, Guantanamo Bay, the Iraq War, and drone strikes.'},
 {name:'Barack Obama',term:'2009–2017',role:'Immigration & Iran',text:'ICE enforcement under Obama focused more on people with criminal records, though deportations remained high. Obama also created the 2015 Iran nuclear deal.'},
-{name:'Donald Trump',term:'2017–2021; 2025–present in the guide',role:'Immigration & Iran',text:'The notes describe expanded ICE operations and withdrawal from the Iran nuclear deal.'},
-{name:'Joe Biden',term:'2021–present in the guide',role:'Iran policy',text:'The notes say the Biden administration made no progress restoring the Iran nuclear deal.'},
+{name:'Donald Trump',term:'2017–2021; 2025–present',role:'Immigration & Iran',text:'Expanded ICE operations and withdrew from the Iran nuclear deal.'},
+{name:'Joe Biden',term:'2021–present',role:'Iran policy',text:'The Biden administration made no progress restoring the Iran nuclear deal.'},
 {name:'Jefferson Davis',term:'1861–1865',role:'Confederate president',text:'Elected president of the Confederate States of America after Southern secession.'}
 ];
 const root=document.querySelector('#presidentList'), search=document.querySelector('#search'), count=document.querySelector('#count');
-function render(){const q=search.value.trim().toLowerCase();const items=PRESIDENTS.filter(p=>[p.name,p.term,p.role,p.text].join(' ').toLowerCase().includes(q));count.textContent=`Showing ${items.length} of ${PRESIDENTS.length}`;root.innerHTML='';if(!items.length){root.innerHTML='<div class="empty">No matching presidents.</div>';return}items.forEach(p=>{const el=document.createElement('article');el.className='president';el.innerHTML=`<div class="president-date">${p.term}</div><div class="president-card"><span class="role">${p.role}</span><h3>${p.name}</h3><p>${p.text}</p></div>`;root.appendChild(el)})}
+function render(){const q=search.value.trim().toLowerCase();const items=PRESIDENTS.filter(p=>[p.name,p.term,p.role,p.text].join(' ').toLowerCase().includes(q));count.textContent=`Showing ${items.length} of ${PRESIDENTS.length}`;root.innerHTML='';if(!items.length){root.innerHTML='<div class="empty">No matching presidents.</div>';return}items.forEach(p=>{const el=document.createElement('article');el.className='president';el.innerHTML=`<div class="president-date">${p.term}</div><div class="president-card"><h3>${p.name}</h3><p>${p.text}</p></div>`;root.appendChild(el)})}
 search.addEventListener('input',render);render();
 </script>
 </body>
