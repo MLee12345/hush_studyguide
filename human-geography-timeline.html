@@ -18,6 +18,9 @@ nav{position:sticky;top:0;z-index:5;background:rgba(247,247,242,.94);backdrop-fi
 @media(max-width:760px){.hero{grid-template-columns:1fr}.hero-stat{max-width:260px}.timeline:before{left:10px}.event{grid-template-columns:1fr;gap:7px;margin-left:26px}.event-date{text-align:left;padding:0}.event-card:before{left:-23px;top:20px}.section{padding:34px 0}}
 .date-flip-inner{width:178px;transform-origin:100% 50%}.date-front{inset:auto;top:0;right:0;width:30px;height:30px}.date-back{inset:0;left:auto;right:0;width:178px;max-width:178px;height:auto;min-height:30px;transform:rotateY(180deg);text-align:right;white-space:normal;overflow-wrap:anywhere}.date-back{align-content:center}
 @media(max-width:760px){.event-date.date-hidden{justify-content:flex-start}.date-flip-inner{transform-origin:0 50%}.date-front{left:0;right:auto}.date-back{left:0;right:auto;text-align:left}}
+.event-date:not(.date-hidden){padding-top:22px}
+.date-back{top:50%;right:0;bottom:auto;left:auto;height:auto;min-height:30px;transform:translateY(-50%) rotateY(180deg);display:flex;align-items:center;justify-content:flex-end;align-content:normal}
+@media(max-width:760px){.event-date:not(.date-hidden){padding-top:0}.date-flip{width:100%;flex:1 1 auto}.date-flip-inner{width:100%}.date-back{left:0;right:0;width:100%;max-width:100%;text-align:left}}
 </style>
 </head>
 <body id="top">
