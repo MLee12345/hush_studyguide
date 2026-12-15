@@ -16,19 +16,22 @@ nav{position:sticky;top:0;z-index:5;background:rgba(247,247,242,.94);backdrop-fi
 .timeline{position:relative;margin-top:28px}.timeline:before{content:"";position:absolute;left:200px;top:0;bottom:0;width:2px;background:var(--teal)}.event{display:grid;grid-template-columns:190px 1fr;gap:30px;position:relative;margin:0 0 22px}.event-date{text-align:right;color:var(--teal);font-weight:850;font-size:.9rem;padding:18px 12px 0 0;white-space:normal;overflow-wrap:anywhere;line-height:1.25}.event-date.date-hidden{display:flex;justify-content:flex-end;align-items:flex-start}.date-mode-link{color:inherit;font-weight:inherit;text-decoration:none;cursor:pointer}.date-mode-link:focus-visible{outline:2px solid currentColor;outline-offset:3px}.date-flip{width:30px;height:30px;padding:0;border:0;background:transparent;perspective:500px;cursor:pointer;flex:0 0 30px}.date-flip:focus-visible{outline:2px solid var(--teal);outline-offset:3px;border-radius:50%}.date-flip-inner{display:block;position:relative;width:100%;height:100%;transform-style:preserve-3d;transition:transform .6s cubic-bezier(.2,.7,.2,1)}.date-flip.is-revealed .date-flip-inner{transform:rotateY(180deg)}.date-face{position:absolute;display:grid;place-items:center;backface-visibility:hidden}.date-front{inset:0;border:2px solid var(--teal);border-radius:50%;background:var(--paper);color:var(--teal);font:inherit;font-weight:900;line-height:1}.date-back{top:0;left:50%;width:max-content;min-width:30px;height:30px;transform:translateX(-50%) rotateY(180deg);color:var(--teal);font:inherit;font-weight:850;line-height:1;white-space:nowrap;pointer-events:none}.date-flip:hover .date-front{background:#e9eeef}.event-card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 21px;box-shadow:0 4px 12px rgba(20,33,61,.035);position:relative}.event-card:before{content:"";position:absolute;left:-26px;top:22px;width:13px;height:13px;background:var(--paper);border:4px solid var(--teal);border-radius:50%;box-shadow:0 0 0 4px var(--paper)}.event h3{font-size:1.08rem;margin:0 0 4px;color:var(--navy)}.event p{margin:0;color:#344054}.empty{padding:28px;border:1px dashed var(--line);border-radius:14px;color:var(--muted);background:#fff}
 .presidents{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px}.president{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:19px;box-shadow:0 4px 12px rgba(20,33,61,.035)}.president h3{margin:0;color:var(--navy);font-size:1.1rem}.term{font-size:.82rem;color:var(--teal);font-weight:800;margin:3px 0 10px}.president p{margin:0;color:#344054}.president .role{display:inline-block;font-size:.72rem;text-transform:uppercase;letter-spacing:.08em;font-weight:850;color:var(--gold);margin-bottom:8px}.terms-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:16px}.term-card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:19px;box-shadow:0 4px 12px rgba(20,33,61,.035)}.term-card h3{margin:0 0 6px;color:var(--navy);font-size:1.08rem}.term-card p{margin:0;color:#344054}.note{background:#fff7e8;border:1px solid #f3d49c;border-radius:14px;padding:16px 18px;color:#684b19;margin-top:20px}.backtop{text-decoration:none;color:var(--teal);font-weight:800;font-size:.9rem}.floating-top{position:fixed;right:22px;bottom:22px;z-index:10;width:46px;height:46px;display:grid;place-items:center;border-radius:50%;background:var(--teal);color:#fff;text-decoration:none;font-size:1.35rem;font-weight:900;box-shadow:0 8px 18px rgba(15,118,110,.28)}.floating-top:hover{background:#0b5e58}footer{background:var(--navy);color:#dfe7f0;padding:28px 0;margin-top:22px;font-size:.9rem}footer p{margin:0}.small{font-size:.88rem;color:var(--muted)}
 @media(max-width:760px){.hero{grid-template-columns:1fr}.hero-stat{max-width:260px}.timeline:before{left:10px}.event{grid-template-columns:1fr;gap:7px;margin-left:26px}.event-date{text-align:left;padding:0}.event-card:before{left:-23px;top:20px}.section{padding:34px 0}}
-.date-flip-inner{width:178px;transform-origin:100% 50%}.date-front{inset:auto;top:0;right:0;width:30px;height:30px}.date-back{inset:0;left:auto;right:0;width:178px;max-width:178px;height:auto;min-height:30px;transform:rotateY(180deg);text-align:right;white-space:normal;overflow-wrap:anywhere}.date-back{align-content:center}
-@media(max-width:760px){.event-date.date-hidden{justify-content:flex-start}.date-flip-inner{transform-origin:0 50%}.date-front{left:0;right:auto}.date-back{left:0;right:auto;text-align:left}}
 .event-date:not(.date-hidden){padding-top:22px}
-.date-back{top:50%;right:0;bottom:auto;left:auto;height:auto;min-height:30px;transform:translateY(-50%) rotateY(180deg);display:flex;align-items:center;justify-content:flex-end;align-content:normal}
-@media(max-width:760px){.event-date:not(.date-hidden){padding-top:0}.date-flip{width:100%;flex:1 1 auto}.date-flip-inner{width:100%}.date-back{left:0;right:0;width:100%;max-width:100%;text-align:left}}
-.date-flip-inner{right:148px}
-.date-front{z-index:2}
-.date-back{z-index:1}
+
+/* In quiz mode the question mark sits on the timeline marker. Its back face
+   uses the same left-of-line slot as a normal timeline date. */
+.event-date.date-hidden{position:relative;z-index:3;display:block;padding:18px 12px 0 0;height:48px}
+.event-date.date-hidden .date-flip{position:absolute;top:18px;right:-25px;width:30px;height:30px;display:block;overflow:visible;transform:none}
+.date-flip-inner{position:relative;width:30px;height:30px;right:auto;transform-origin:50% 50%}
+.date-front{inset:0;width:30px;height:30px;z-index:2}
+.date-back{top:0;right:37px;left:auto;width:178px;max-width:178px;height:30px;min-height:30px;display:flex;align-items:center;justify-content:flex-end;transform:rotateY(180deg);text-align:right;white-space:normal;overflow-wrap:anywhere;z-index:1}
 .date-flip.is-revealed .date-front{z-index:1}
 .date-flip.is-revealed .date-back{z-index:2}
-.event-date.date-hidden .date-flip{transform:translateX(37px)}
-.event-date.date-hidden{position:relative;z-index:3}
-@media(max-width:760px){.date-flip-inner{right:0}.event-date.date-hidden .date-flip{transform:translateX(-16px)}}
+@media(max-width:760px){
+  .event-date.date-hidden{padding:0;height:30px}
+  .event-date.date-hidden .date-flip{top:0;left:-16px;right:auto}
+  .date-back{left:37px;right:auto;width:calc(100vw - 84px);max-width:calc(100vw - 84px);justify-content:flex-start;text-align:left}
+}
 </style>
 </head>
 <body id="top">
