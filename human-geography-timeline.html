@@ -21,6 +21,13 @@ nav{position:sticky;top:0;z-index:5;background:rgba(247,247,242,.94);backdrop-fi
 .event-date:not(.date-hidden){padding-top:22px}
 .date-back{top:50%;right:0;bottom:auto;left:auto;height:auto;min-height:30px;transform:translateY(-50%) rotateY(180deg);display:flex;align-items:center;justify-content:flex-end;align-content:normal}
 @media(max-width:760px){.event-date:not(.date-hidden){padding-top:0}.date-flip{width:100%;flex:1 1 auto}.date-flip-inner{width:100%}.date-back{left:0;right:0;width:100%;max-width:100%;text-align:left}}
+.date-flip-inner{right:148px}
+.date-front{z-index:2}
+.date-back{z-index:1}
+.date-flip.is-revealed .date-front{z-index:1}
+.date-flip.is-revealed .date-back{z-index:2}
+.event-date.date-hidden .date-flip{transform:translateX(37px)}
+@media(max-width:760px){.date-flip-inner{right:0}.event-date.date-hidden .date-flip{transform:translateX(-16px)}}
 </style>
 </head>
 <body id="top">
