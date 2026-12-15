@@ -18,8 +18,8 @@ nav{position:sticky;top:0;z-index:5;background:rgba(247,247,242,.94);backdrop-fi
 </head>
 <body id="top">
 <nav><div class="wrap nav-inner"><a href="human-geography-timeline.html">Timeline</a><a href="terms.html">Key terms</a><a href="presidents.html">Presidents</a><span class="site-brand">HUSH Study Guide</span></div></nav>
-<main class="wrap"><section class="section" id="presidents"><div class="section-head"><div><h2>Presidential profiles</h2><p class="section-intro">Search by name, period, role, or action.</p></div><a class="backtop" href="#top">Back to top ↑</a></div><div class="controls"><input id="search" type="search" placeholder="Search presidents…" aria-label="Search presidents"><span class="count" id="count"></span></div><div class="presidents" id="presidentList"></div></section></main>
-<a class="floating-top" href="#top" aria-label="Back to top" title="Back to top">↑</a>
+<main class="wrap"><section class="section" id="presidents"><div class="section-head"><div><h2>Presidential profiles</h2><p class="section-intro">Search by name, period, role, or action.</p></div></div><div class="controls"><input id="search" type="search" placeholder="Search presidents…" aria-label="Search presidents"><span class="count" id="count"></span></div><div class="presidents" id="presidentList"></div></section></main>
+<a class="floating-top" href="#top" aria-label="Scroll to top">↑</a>
 <script>
 const PRESIDENTS = [
 {name:'George Washington',term:'1789–1797',role:'First U.S. president',text:'Washington earned the “Town Destroyer” nickname after ordering the destruction of 30 Iroquois towns.'},
@@ -47,6 +47,7 @@ const PRESIDENTS = [
 const root=document.querySelector('#presidentList'), search=document.querySelector('#search'), count=document.querySelector('#count');
 function render(){const q=search.value.trim().toLowerCase();const items=PRESIDENTS.filter(p=>[p.name,p.term,p.role,p.text].join(' ').toLowerCase().includes(q));count.textContent=`Showing ${items.length} of ${PRESIDENTS.length}`;root.innerHTML='';if(!items.length){root.innerHTML='<div class="empty">No matching presidents.</div>';return}items.forEach(p=>{const el=document.createElement('article');el.className='president';el.innerHTML=`<div class="president-date">${p.term}</div><div class="president-card"><h3>${p.name}</h3><p>${p.text}</p></div>`;root.appendChild(el)})}
 search.addEventListener('input',render);render();
+document.querySelectorAll('.floating-top').forEach(button=>button.addEventListener('click',event=>{event.preventDefault();window.scrollTo({top:0,behavior:'smooth'})}));
 </script>
 </body>
 </html>

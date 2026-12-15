@@ -21,9 +21,9 @@ nav{position:sticky;top:0;z-index:5;background:rgba(247,247,242,.94);backdrop-fi
 <body id="top">
 <nav><div class="wrap nav-inner"><a href="human-geography-timeline.html">Timeline</a><a href="terms.html">Key terms</a><a href="presidents.html">Presidents</a><span class="site-brand">HUSH Study Guide</span></div></nav>
 <main class="wrap">
-<section class="section" id="timeline"><div class="section-head"><div><h2>Timeline</h2><p class="section-intro">Use the search box to find a term, person, place, law, or event. Filter by the guide’s broad topic areas.</p></div><a class="backtop" href="#top">Back to top ↑</a></div><div class="controls"><input id="search" type="search" placeholder="Search the timeline…" aria-label="Search the timeline"><select id="category" aria-label="Filter by category"><option value="all">All categories</option></select><span class="count" id="count"></span></div><div class="timeline" id="timelineList"></div></section>
+<section class="section" id="timeline"><div class="section-head"><div><h2>Timeline</h2><p class="section-intro">Use the search box to find a term, person, place, law, or event. Filter by the guide’s broad topic areas.</p></div></div><div class="controls"><input id="search" type="search" placeholder="Search the timeline…" aria-label="Search the timeline"><select id="category" aria-label="Filter by category"><option value="all">All categories</option></select><span class="count" id="count"></span></div><div class="timeline" id="timelineList"></div></section>
 </main>
-<a class="floating-top" href="#top" aria-label="Back to top" title="Back to top">↑</a>
+<a class="floating-top" href="#top" aria-label="Scroll to top">↑</a>
 <script>
 const EVENTS = [
 {title:'Ohlone',date:'Before 1492',cat:'Indigenous & colonialism',text:'California communities with tule homes, seasonal hunting, fishing, and gathering, periodic landscape burning, tule boats, and Northern California Kuksu religion.'},
@@ -281,6 +281,7 @@ function renderTerms(){const q=termSearch.value.trim().toLowerCase();const filte
 function render(){const q=search.value.trim().toLowerCase(), c=catSelect.value; const filtered=EVENTS.filter(e=>(c==='all'||e.cat===c)&&(!q||[e.title,e.date,e.cat,e.text].join(' ').toLowerCase().includes(q))); count.textContent=`Showing ${filtered.length} of ${EVENTS.length}`; list.innerHTML=''; if(!filtered.length){list.innerHTML='<div class="empty">No matching entries. Try a broader search or choose “All categories.”</div>';return} filtered.forEach(e=>{const el=document.createElement('article');el.className='event';el.innerHTML=`<div class="event-date">${e.date}</div><div class="event-card"><h3>${e.title}</h3><p>${e.text}</p></div>`;list.appendChild(el)})}
 function renderPresidents(){const root=document.querySelector('#presidentList'); PRESIDENTS.forEach(p=>{const el=document.createElement('article');el.className='president';el.innerHTML=`<span class="role">${p.role}</span><h3>${p.name}</h3><div class="term">${p.term}</div><p>${p.text}</p>`;root.appendChild(el)})}
 search.addEventListener('input',render); catSelect.addEventListener('change',render); render();
+document.querySelectorAll('.floating-top').forEach(button=>button.addEventListener('click',event=>{event.preventDefault();window.scrollTo({top:0,behavior:'smooth'})}));
 </script>
 </body>
 </html>
