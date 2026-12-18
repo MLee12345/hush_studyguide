@@ -16,7 +16,7 @@ nav{position:sticky;top:0;z-index:5;background:rgba(247,247,242,.94);backdrop-fi
 </style>
 </head>
 <body id="top">
-<nav><div class="wrap nav-inner"><a href="human-geography-timeline.html">Timeline</a><a href="terms.html">Key terms</a><a href="presidents.html">Presidents</a><a href="unit3.html">Unit 3</a><span class="site-brand">HUSH Study Guide</span></div></nav>
+<nav><div class="wrap nav-inner"><a href="human-geography-timeline.html">Units 1 &amp; 2</a><a class="active" href="terms.html">Key terms</a><a href="presidents.html">Presidents</a><a href="unit3.html">Unit 3</a><span class="site-brand">HUSH Study Guide</span></div></nav>
 <main class="wrap"><section class="section"><div class="section-head"><div><h1>Key terms</h1><p class="section-intro">Foundational concepts from the guide that stand on their own rather than marking one dated event.</p></div></div><div class="controls"><input id="search" type="search" placeholder="Search key terms…" aria-label="Search key terms"><span class="count" id="count"></span></div><div class="terms-grid" id="termsList"></div></section></main>
 <a class="floating-top" href="#top" aria-label="Scroll to top">↑</a>
 <script>
@@ -32,59 +32,7 @@ const TERMS = [
 {title:'Federalism',text:'Power is divided between the national government and state governments.'},
 {title:'Judicial Review',text:'The judiciary can declare a law unconstitutional.'},
 {title:'Limited Government',text:'Government may act only within the authority given to it by the people and the Constitution.'},
-{title:'Popular Sovereignty',text:'Government authority is created and sustained by the consent of the people.'},
 {title:'Separation of Powers',text:'Basic government powers are distributed among three branches.'},
-{title:'Pure, Speech Plus, and Symbolic Speech',text:'Pure speech communicates ideas through words. Speech plus combines expression with action. Symbolic speech communicates a message through actions or symbols.'},
-{title:'Diplomacy',text:'Negotiating with other nations peacefully.'},
-{title:'Collective Security',text:'Countries work together against any nation that threatens their peace or security.'},
-{title:'Isolationism',text:'Avoiding participation in wars between other nations.'},
-{title:'Imperialism',text:'Creating an empire by dominating other nations for economic, political, ideological, or religious purposes.'},
-{title:'Idealism and Realism',text:'Idealism emphasizes promoting rights, liberty, democracy, and equality abroad. Realism emphasizes gaining power and influence.'},
-{title:'Sectionalism',text:'Exaggerated loyalty to a particular geographic region or idea that creates divisions.'},
-{title:'Just War Theory',text:'Jus ad bellum covers the rules for entering war. Jus in bello covers conduct during war, including limits on weapons and harm to civilians.'},
-{title:'Nuclear Fallout',text:'Dangerous radioactive material produced and spread over a wide area after an atomic bomb is deployed.'},
-{title:'Racial Profiling',text:'Singling people out for suspicion based on perceived race, ethnicity, or religion.'},
-{title:'Islamophobia',text:'Fear, hatred, or prejudice toward Islam or Muslims.'},
-{title:'African Customary Law',text:'Community elders resolve crime and disputes. Land and animals belong to the community, with clans led by chiefs.'},
-{title:'Aztec Law',text:'Royal decrees and inherited customs supported a three-level judicial system and different prison types.'},
-{title:'English Common Law',text:'Precedent, judicial reasoning, and individual rights formed a foundation for the U.S. legal system.'},
-{title:'Hawaiian Kapu',text:'A system of prohibitions focused on justice, unity, protection of vulnerable people, and fair punishment.'},
-{title:'Foundations of Democratic Systems',text:'Checks and balances, federalism, judicial review, limited government, popular sovereignty, and separation of powers.'},
-{title:'Types of Speech',text:'Pure speech, speech plus, and symbolic speech describe protected expression through words, actions, and symbols.'},
-{title:'Idealist',text:'A protector-of-ideals approach that promotes rights, liberty, democracy, and equality abroad.'},
-{title:'Realist',text:'An approach that seeks more power and influence in international affairs.'},
-{title:'Agent Orange',text:'A herbicide sprayed to destroy jungle cover and crops, causing lasting health, environmental, and economic damage.'},
-{title:'Napalm',text:'A highly flammable gel that adhered to skin and burned for a prolonged time.'},
-{title:'Silicon Valley',text:'An immigrant-founded technology center whose startups created jobs and helped develop U.S. technology.'},
-{title:'Salinas Valley',text:'An agricultural region where undocumented immigrant labor has been central to planting, tending, and harvesting crops.'},
-{title:'Absolute Location',text:'A precise position identified with coordinates, an address, or another fixed reference.'},
-{title:'Relative Location',text:'A place’s position described in relation to other places, such as east, west, above, or below.'},
-{title:'Physical Characteristics',text:'Natural features of a place, including climate, weather, and terrain.'},
-{title:'Human Characteristics',text:'Human-made features of a place, including buildings, transportation networks, and settlement patterns.'},
-{title:'Formal Regions',text:'Regions defined by shared measurable traits, such as a Chinatown or a political boundary.'},
-{title:'Functional Regions',text:'Regions organized around a service, activity, or central node, such as an airport or delivery area.'},
-{title:'Perceptual Regions',text:'Regions shaped by people’s impressions, such as Silicon Valley, the Bible Belt, or the Midwest.'},
-{title:'Migration',text:'The movement of people across Earth’s surface.'},
-{title:'Transportation',text:'The physical movement of goods across space.'},
-{title:'Communication',text:'The spread of ideas across space.'},
-{title:'Adaptations',text:'Ways people adjust to environmental conditions, such as using fire to clear forest areas.'},
-{title:'Environmental Impacts',text:'Changes people cause in the environment, including global warming.'},
-{title:'Resources',text:'Materials people use from the environment, such as coal for energy.'},
-{title:'Immigration',text:'Traveling to a country for the purpose of permanent residence.'},
-{title:'Emigration',text:'Leaving a country to live elsewhere.'},
-{title:'Push Factors',text:'Conditions that drive people away from home.'},
-{title:'Pull Factors',text:'Conditions that attract people to a new place.'},
-{title:'Voluntary Migration',text:'Migration chosen by the person moving, often for opportunity or a better life.'},
-{title:'Involuntary Migration',text:'Migration forced by conditions such as war, persecution, or displacement.'},
-{title:'Settler Colonialism',text:'A system that removes Indigenous people and culture in order to replace them with settlers from another place.'},
-{title:'White Supremacy',text:'The belief that white people are superior and should dominate society.'},
-{title:'Economic Exploitation',text:'Taking unfair advantage of less powerful groups to gain wealth or resources.'},
-{title:'Slavery',text:'A system in which people are deprived of freedom, rights, and property and forced to labor.'},
-{title:'Racism',text:'Discrimination or unequal treatment based on perceived racial identity, including subtle barriers in jobs, services, and daily life.'},
-{title:'International Relations',text:'The study of how the United States interacts with other nations through diplomacy, trade, military action, cultural exchange, and international law.'},
-{title:'Homeland Security Act',text:'The law that created the Department of Homeland Security after 9/11.'},
-{title:'Issei',text:'Japanese immigrants to the United States who were barred by law from becoming citizens.'},
-{title:'Nisei',text:'U.S.-born Japanese Americans, including citizens incarcerated during World War II.'}
 ];
 const root=document.querySelector('#termsList'),search=document.querySelector('#search'),count=document.querySelector('#count');
 function render(){const q=search.value.trim().toLowerCase();const items=TERMS.filter(t=>!q||[t.title,t.text].join(' ').toLowerCase().includes(q));count.textContent=`Showing ${items.length} of ${TERMS.length}`;root.innerHTML='';if(!items.length){root.innerHTML='<div class="empty">No matching key terms.</div>';return}items.forEach(t=>{const el=document.createElement('article');el.className='term-card';el.innerHTML=`<h2>${t.title}</h2><p>${t.text}</p>`;root.appendChild(el)})}
